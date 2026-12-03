@@ -1,8 +1,8 @@
-Healthcare Data Cleaning and High-Risk Patient Prediction Using Machine Learning
+# Healthcare Data Cleaning and High-Risk Patient Prediction Using Machine Learning
 
 An end-to-end Data Analytics and Machine Learning project that demonstrates healthcare data cleaning, exploratory data analysis, model comparison, and an interactive Streamlit application.
 
-Project Overview
+## Project Overview
 
 This project focuses on analysing healthcare patient records and developing a machine learning classification system to identify records associated with adverse outcomes.
 
@@ -10,7 +10,7 @@ The project covers the complete workflow, from preparing raw data to developing 
 
 Dataset size: 10,000 records after cleaning
 
-Project Objectives
+## Project Objectives
 
 - Clean and preprocess healthcare data.
 - Identify missing values, duplicates, inconsistencies, and unusual values.
@@ -19,7 +19,7 @@ Project Objectives
 - Compare multiple classification algorithms.
 - Develop an interactive Streamlit application.
 
-Dataset Description
+## Dataset Description
 
 The project uses a synthetic healthcare dataset containing 10,000 patient records after cleaning.
 
@@ -35,7 +35,7 @@ The dataset includes information such as:
 - BMI
 - Recorded patient outcomes
 
-Target Variable
+## Target Variable
 
 The target variable is "adverse_outcome".
 
@@ -44,7 +44,7 @@ The target variable is "adverse_outcome".
 
 The model estimates the likelihood of the adverse-outcome class. It does not predict death specifically.
 
-Data Cleaning and Preprocessing
+## Data Cleaning and Preprocessing
 
 The following activities were performed:
 
@@ -55,7 +55,7 @@ The following activities were performed:
 - Converted categorical variables into machine-readable formats.
 - Prepared the dataset for model training.
 
-Exploratory Data Analysis
+## Exploratory Data Analysis
 
 EDA was performed to understand patient characteristics and recorded outcome distributions.
 
@@ -69,7 +69,7 @@ The analysis explored:
 - Recorded patient outcomes
 - Clinical measurements
 
-Machine Learning Models
+## Machine Learning Models
 
 Three classification algorithms were trained and evaluated:
 
@@ -84,16 +84,17 @@ The models were compared using:
 - Recall
 - F1-score
 
-Model Performance
+## Model Performance
 
-Model| Accuracy| Precision| Recall| F1-score
-Logistic Regression| 93.2%| 90.5%| 87.8%| 89.1%
-Random Forest| 90.8%| 88.0%| 82.1%| 85.0%
-SVM| 92.5%| 85.7%| 92.0%| 88.7%
+Model| Accuracy| Precision| Recall| F1-score|
+|---|---:|---:|---:|---:|
+|Logistic Regression| 93.2%| 90.5%| 87.8%| 89.1%|
+|Random Forest| 90.8%| 88.0%| 82.1%| 85.0%|
+|SVM| 92.5%| 85.7%| 92.0%| 88.7%|
 
 Logistic Regression was selected for the application based on its overall test performance and highest F1-score among the three evaluated models. SVM achieved the highest recall.
 
-Streamlit Application
+## Streamlit Application
 
 The project includes three interactive sections:
 
@@ -115,7 +116,7 @@ The project includes three interactive sections:
 - Compare Logistic Regression, Random Forest, and SVM.
 - View accuracy, precision, recall, and F1-score.
 
-Technologies Used
+## Technologies Used
 
 - Python
 - Pandas
@@ -126,31 +127,25 @@ Technologies Used
 - Joblib
 - Git and GitHub
 
-Project Structure
+## Project Structure
 
-Healthcare_Patient_Prediction/
-│
-├── .streamlit/
-│   └── config.toml
-│
-├── datasets/
-│   ├── notebooks/
-│   ├── cleaned_healthcare_dataset.csv
-│   ├── full_dataset.csv
-│   ├── selected_healthcare_prediction_model.pkl
-│   └── final_model_comparison.csv
-│
-├── outputs/
-│   └── charts/
-│
-├── src/
-│   ├── app.py
-│   └── model.py
-│
-├── README.md
-└── requirements.txt
+- *.streamlit/*
+  - config.toml
+- *datasets/*
+  - cleaned_healthcare_dataset.csv
+  - full_dataset.csv
+  - notebooks/
+    - analysis.ipynb
+- *outputs/*
+  - charts/
+- *src/*
+  - app.py
+  - model.py
+- README.md
+- requirements.txt
 
-How to Run the Project Locally
+
+## How to Run the Project Locally
 Step 1: Clone the repository
 git clone 
 https://github.com/harinigobinathan2-bot/healthcare-risk-prediction.git
@@ -164,13 +159,13 @@ pip install -r requirements.txt
 Step 4: Run the Streamlit application
 streamlit run src/app.py
 
-Live Application
-Open Healthcare Risk Prediction System
+## Live Application
+[Open Healthcare Risk Prediction System](https://healthcare-risk-prediction-hg.streamlit.app)
 
-GitHub Repository
-View Source Code on GitHub
+## GitHub Repository
+[View Source Code on GitHub](https://github.com/harinigobinathan2-bot/healthcare-risk-prediction)
 
-Limitations and Disclaimer
+## Limitations and Disclaimer
 
 This project is developed for academic and educational demonstration using synthetic healthcare data.
 
@@ -178,5 +173,5 @@ The model has not been clinically validated and must not be used for real patien
 
 Real-world healthcare use would require genuine longitudinal patient data, independent validation, fairness evaluation, and clinical oversight.
 
-Conclusion
+## Conclusion
 This project demonstrates an end-to-end application of Data Analytics and Machine Learning, combining data cleaning, exploratory analysis, classification algorithms, model evaluation, and interactive application development.
