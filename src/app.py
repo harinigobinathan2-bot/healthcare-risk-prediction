@@ -204,14 +204,12 @@ def load_datasets() -> tuple[pd.DataFrame, pd.DataFrame]:
     return source, cleaned
 
 
-@st.cache_resource(show_spinner="Loading saved prediction model...")
 def load_model():
     if not MODEL_PATH.exists():
         raise FileNotFoundError(f"Saved prediction model not found: {MODEL_PATH}")
     return joblib.load(MODEL_PATH)
 
 
-@st.cache_data(show_spinner=False)
 def load_model_comparison() -> pd.DataFrame:
     return pd.read_csv(MODEL_COMPARISON_PATH)
 
@@ -666,17 +664,6 @@ def render_prediction(data: pd.DataFrame) -> None:
             )
             gender = demographic_columns[2].selectbox("Gender", gender_options)
 
-            profile_columns = st.columns(3)
-            ethnicity = profile_columns[0].selectbox(
-                "Ethnicity", sorted(data["ethnicity"].dropna().astype(str).unique())
-            )
-            region = profile_columns[1].selectbox(
-                "Region", sorted(data["region"].dropna().astype(str).unique())
-            )
-            profile_columns[2].caption(
-                "Age group and model midpoint are derived from age."
-            )
-
         with st.container(border=True):
             st.subheader("Condition and Medication")
             condition_columns = st.columns(3)
@@ -796,8 +783,6 @@ def render_prediction(data: pd.DataFrame) -> None:
                         "age_range": age_range,
                         "age_midpoint": midpoint_by_age_range[age_range],
                         "gender": gender,
-                        "ethnicity": ethnicity,
-                        "region": region,
                         "icd10_code": icd10_code,
                         "condition": condition,
                         "severity": severity,
