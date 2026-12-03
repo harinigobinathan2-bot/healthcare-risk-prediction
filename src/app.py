@@ -157,12 +157,12 @@ st.markdown(
         border-color: #4ade80 !important;
     }
     [class*="st-key-risk_result_"] h3 {margin-top: 0.2rem; margin-bottom: 0.4rem;}
-    .st-key-risk_result_high h3 {color: #fca5a5 !important;}
-    .st-key-risk_result_low h3 {color: #86efac !important;}
     [class*="st-key-risk_result_"] p,
     [class*="st-key-risk_result_"] h3 {
         color: #f8fafc !important;
     }
+    .st-key-risk_result_high h3 {color: #fca5a5 !important;}
+    .st-key-risk_result_low h3 {color: #86efac !important;}
     .risk-probability {
         color: #ffffff;
         font-size: clamp(2.5rem, 6vw, 4rem);
